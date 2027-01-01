@@ -10,8 +10,8 @@ keywords = ["chat", "p2p", "tui", "ble", "offline", "privacy", "noise", "e2ee", 
 winget = "Java-Mx.BitChat"
 
 [install.windows]
-type = "exe"
-asset_pattern = "BitChat-*-windows-x64.exe"
+type = "zip"
+asset_pattern = "BitChat-*-windows-x64.zip"
 arches = ["x86_64"]
 emulation = false
 
